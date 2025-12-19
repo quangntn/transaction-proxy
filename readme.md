@@ -1,0 +1,1 @@
+curl -X POST "http://localhost:8080/api/test/update-user?username=hart&email=haha@example.com&isFlush=false&isNative=true"
